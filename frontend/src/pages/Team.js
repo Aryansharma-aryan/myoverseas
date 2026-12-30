@@ -5,7 +5,7 @@ import ukConsult from "../assets/jagdeepuk.jpeg";
 import team2 from "../assets/vasundha.jpeg";
 import team3 from "../assets/supreet.jpeg";
 import Australia from "../assets/anchal.jpg";
-import hrPortrait from "../assets/HR.jpeg";
+import simranPortrait from "../assets/chopra.jpeg";
 
 import jashanpreet from "../assets/jashanpreet.jpg"
 
@@ -330,60 +330,76 @@ const Team = () => {
 
       {/* Team Cards Grid */}
       <article
-        aria-labelledby="hr-profile-title"
-        className="relative z-10 mx-auto mb-14 grid w-full max-w-3xl overflow-hidden rounded-lg border border-amber-300/30 bg-[#17191d] shadow-2xl transition-shadow duration-300 hover:shadow-[0_16px_50px_rgba(251,191,36,0.12)] sm:grid-cols-[240px_minmax(0,1fr)]"
+        aria-labelledby="simran-profile-title"
+        className="relative z-10 mx-auto mb-14 w-full max-w-5xl overflow-hidden rounded-3xl border border-white/10 bg-[#111827] shadow-[0_24px_80px_rgba(0,0,0,0.38)] transition duration-500 hover:-translate-y-1 hover:border-amber-300/30 hover:shadow-[0_28px_90px_rgba(0,0,0,0.5)]"
       >
-        <div className="relative bg-[#bec6c8]">
+        <div className="grid sm:grid-cols-[minmax(260px,0.82fr)_1.5fr]">
+        <div className="group relative min-h-[320px] overflow-hidden bg-[#bec6c8] sm:min-h-[430px]">
           <img
-            src={hrPortrait}
-            alt="Sahab Singh, Human Resources at Vertex Study Visa"
+            src={simranPortrait}
+            alt="Simran Chopra, Accounts and Finance Executive at Vertex Study Visa Pvt. Ltd."
             loading="lazy"
             decoding="async"
-            width="1048"
-            height="1570"
-            className="mx-auto block h-auto w-full max-w-[280px] sm:max-w-none"
+            width="1170"
+            height="1280"
+            className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
           />
+          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-slate-950/80 to-transparent" />
+          <div className="absolute bottom-5 left-5 rounded-full border border-white/20 bg-slate-950/55 px-4 py-2 text-xs font-semibold tracking-wide text-white backdrop-blur-md">
+            Finance &amp; Accounts
+          </div>
         </div>
-        <div className="flex min-w-0 flex-col justify-center border-t-2 border-amber-300 px-6 py-8 sm:border-l-2 sm:border-t-0 sm:px-8">
+        <div className="relative flex min-w-0 flex-col justify-center overflow-hidden px-6 py-8 sm:px-10 sm:py-10">
+          <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-amber-300/10 blur-3xl" />
+          <div className="relative">
           <div className="mb-5 flex items-center gap-3 text-amber-300">
-            <FaUserTie className="h-5 w-5 shrink-0" aria-hidden="true" />
-            <span className="text-sm font-semibold">Meet our HR</span>
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-300/20 bg-amber-300/10">
+              <FaUserTie className="h-4 w-4" aria-hidden="true" />
+            </span>
+            <span className="text-xs font-bold uppercase tracking-[0.2em]">Meet the team</span>
           </div>
-          <h3 id="hr-profile-title" className="text-3xl font-bold leading-tight text-white">
-            Sahab Singh
+          <h3 id="simran-profile-title" className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
+            Simran Chopra
           </h3>
-          <p className="mt-2 text-sm font-medium text-amber-200">Human Resources</p>
-          <p className="mt-1 text-sm text-gray-300">Vertex Study Visa</p>
-          <div className="mt-4 flex items-center gap-3 text-sm font-semibold text-amber-200">
-            <FaAward className="h-5 w-5 shrink-0" aria-hidden="true" />
-            <span>10 Years of Experience</span>
-          </div>
-          <div className="my-6 h-px w-12 bg-amber-300/60" />
-          <p className="mt-3 text-sm leading-7 text-gray-300">
-            Supporting the people behind every new beginning.
+          <p className="mt-4 max-w-xl border-l-[3px] border-amber-300 pl-4 text-2xl font-bold leading-tight tracking-tight text-amber-200 sm:text-3xl">
+            Accounts &amp; Finance Executive
           </p>
-          <div className="mt-6 flex items-center gap-3 text-sm">
-            <FaGraduationCap className="h-5 w-5 shrink-0 text-teal-300" aria-hidden="true" />
-            <p className="text-gray-300">Education <span className="ml-2 font-semibold text-white">Graduate</span></p>
+          <p className="mt-1 text-sm text-slate-400">Vertex Study Visa Pvt. Ltd.</p>
+          <div className="my-6 flex items-center gap-3">
+            <span className="h-px w-10 bg-amber-300/70" />
+            <span className="h-1 w-1 rounded-full bg-amber-300/70" />
+            <span className="h-px w-10 bg-amber-300/20" />
+          </div>
+          <p className="max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
+            Simran supports the company's day-to-day financial operations, helping keep student fee records, payments, and account information accurate and organized. She handles financial details with care and values clear, transparent communication with students and their families.
+          </p>
           </div>
         </div>
-        <div className="border-t border-white/10 px-6 py-7 sm:col-span-2 sm:px-8">
-          <h4 className="flex items-center gap-3 text-lg font-semibold text-amber-200">
-            <FaUsers className="h-5 w-5 shrink-0" aria-hidden="true" />
-            HR Responsibilities
-          </h4>
-          <ul className="mt-5 grid gap-x-8 gap-y-5 sm:grid-cols-2">
+        </div>
+        <div className="border-t border-white/10 bg-slate-950/35 px-6 py-7 sm:px-10 sm:py-8">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-300">Behind the details</p>
+              <h4 className="mt-1 text-xl font-semibold text-white sm:text-2xl">How Simran supports the team</h4>
+            </div>
+            <FaUsers className="mb-1 h-5 w-5 text-amber-300/70" aria-hidden="true" />
+          </div>
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              ["Recruitment & Onboarding", "Coordinate hiring, interviews, and onboarding to help new employees settle into the team."],
-              ["Employee Support", "Address employee queries, support workplace communication, and help resolve day-to-day concerns."],
-              ["Attendance & Leave", "Maintain attendance and leave records, and coordinate staff availability with management."],
-              ["Employee Records", "Organize employee documentation and keep personnel information accurate and confidential."],
-              ["Daily Work Coordination", "Coordinate with departments, follow up on assigned work, and support smooth daily office operations."],
-              ["Policies & Team Development", "Communicate company policies, coordinate training, and encourage a respectful, collaborative workplace."],
-            ].map(([title, description]) => (
-              <li key={title} className="border-l-2 border-teal-300/40 pl-4">
+              ["01", "Student fee records", "Keeps student fee information and related records organized."],
+              ["02", "Payment processing", "Supports the accurate recording and processing of payments."],
+              ["03", "Account reconciliation", "Helps review account records and reconcile transactions."],
+              ["04", "Financial documentation", "Maintains clear, accessible payment and finance documents."],
+              ["05", "Day-to-day finance", "Supports routine accounting and financial operations."],
+              ["06", "Care & confidentiality", "Treats financial information with discretion and care."],
+            ].map(([number, title, description]) => (
+              <li key={title} className="rounded-2xl border border-white/[0.07] bg-white/[0.035] p-4 transition-colors hover:border-teal-300/25 hover:bg-white/[0.06]">
+                <div className="mb-3 flex items-center gap-2">
+                  <span className="text-xs font-bold tracking-widest text-teal-300">{number}</span>
+                  <span className="h-px flex-1 bg-white/10" />
+                </div>
                 <h5 className="text-sm font-semibold text-white">{title}</h5>
-                <p className="mt-1 text-sm leading-6 text-gray-300">{description}</p>
+                <p className="mt-1 text-xs leading-5 text-slate-400">{description}</p>
               </li>
             ))}
           </ul>
