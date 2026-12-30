@@ -32,6 +32,8 @@ const TeamCard3D = ({ name, role, image, experience, specialties, achievements, 
           <img 
             src={image} 
             alt={name} 
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover"
           />
         </div>
@@ -370,9 +372,17 @@ const Team = () => {
             <span className="h-1 w-1 rounded-full bg-amber-300/70" />
             <span className="h-px w-10 bg-amber-300/20" />
           </div>
-          <p className="max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-            Simran supports the company's day-to-day financial operations, helping keep student fee records, payments, and account information accurate and organized. She handles financial details with care and values clear, transparent communication with students and their families.
-          </p>
+          <div className="max-w-2xl space-y-3 text-sm leading-7 text-slate-300 sm:text-base">
+            <p>
+              As an integral member of Vertex Study Visa Pvt. Ltd., Simran oversees the company’s accounting and financial operations, helping ensure accuracy, transparency, and professionalism in every transaction.
+            </p>
+            <p>
+              She brings care and attention to student fee management, financial documentation, payment processing, and account reconciliation, helping provide students and their families with a clear and reliable experience.
+            </p>
+            <p>
+              Her commitment to financial integrity, confidentiality, and dependable day-to-day work reflects the values of Vertex Study Visa.
+            </p>
+          </div>
           </div>
         </div>
         </div>
